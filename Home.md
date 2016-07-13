@@ -1,5 +1,5 @@
 #Download
-支持断点续传功能的Android下载Demo，该demo是对慕课网的Android断点续传功能视频的改造。
+支持断点续传功能的Android下载Demo，该demo是对慕课网的Android-Service系列之断点续传下载视频的改造。
 
 #完成的功能：
 	1.文件的下载，暂停和断点续传
